@@ -1,7 +1,9 @@
 
 
 # Arun (Geetha) Viswanathan
+
 🔗 [Profile](https://arunviswanathan91.github.io/) 
+
 <img align="right" width="38%" src="./212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="late night coding">
 Wet lab scientist who somehow ended up writing Python at 2am. _this is not a prof. CV for that you might need to find me on [LinkedIn](https://www.linkedin.com/in/arungeethaviswanathan/) or click above_
 
